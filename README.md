@@ -46,9 +46,3 @@ jupyter notebook chatbot.ipynb
 
 ## Objective
 To understand the basic implementation of a pretrained Large Language Model and its text generation process.
-
-## Future Improvements
-- Implement conversational memory.
-- Improve response quality.
-- Add an interactive chatbot interface.
-- Experiment with different text generation parameters.
